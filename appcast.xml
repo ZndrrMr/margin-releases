@@ -5,17 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Sun, 29 Nov 2026 20:36:41 -0500</pubDate>
+            <pubDate>Mon, 30 Nov 2026 00:27:37 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>203</sparkle:version>
+            <sparkle:version>204</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[The chat is a new window modelled on a clean, familiar chat design: one message bar at the bottom, and a down arrow that folds the window back into that bar. Its three-dot menu finds a past answer, copies or clears the conversation. The Now menu and the spaces sidebar are gone; on Mac the only sidebar is the chat, when you open it. Boards pan again after you enter them from the home, a space opens from the home the same way a subspace does, the home's zoom springs back like a board's, the three-dot button is round again, drop caps take the text colour, and cards stay inside the tray.
-]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-203/Margin-1.3.0-203.dmg" length="56431310" type="application/octet-stream" sparkle:edSignature="D1YhiFo+J/imnuCfEFG8AbHNvLBav4eNz5GaO4qnkXudS2Stsi08d8MXGDp0JWNyzsZrNl2wIB6e5RM0P08KBw=="></enclosure>
+            <description sparkle:format="plain-text"><![CDATA[The chat now opens in a floating glass panel on the right, exactly as wide as the message bar, and closes back into it. The board's tools sit at the left of the bottom row with the message bar beside them, both in the same liquid glass. The home's cards keep their dark paper after you switch away and come back, and the home no longer jumps while you scroll.]]></description>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-204/Margin-1.3.0-204.dmg" length="56475342" type="application/octet-stream" sparkle:edSignature="YaTZnN8iFW4nT8OjgPloVfw8+dVnEXGqKxnQSOLTBd9SMy/4LyJZpsvfJbvaJrx8xoS2KODMDmM1vhnsDICLAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: M+cjfouGqLRrjYQuo1cOnGZDs0NwqVfzmXFWyhx4DW7v93ELmf1kjf7UiJyFDmuuUCLno7VSz3wBgu5nbKHLDw==
-length: 1777
+edSignature: aS9uAQJiBQw0NuhighKzBr2N3Y5MMgSBlo2iOjo4dDWiHouBbCHtIdk/X1AJlgiG3rdLh8iTpzZQDKdGtFUECA==
+length: 1545
 -->
