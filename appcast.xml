@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Mon, 30 Nov 2026 02:07:39 -0500</pubDate>
+            <pubDate>Mon, 30 Nov 2026 12:49:54 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>205</sparkle:version>
+            <sparkle:version>206</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[The chat now grows out of the message bar into a floating glass window over the canvas, and sinks back into it the same way. The window has a down button to put it away, and the board's top-right buttons step aside while it is open, so there is only one … menu.
+            <description sparkle:format="plain-text"><![CDATA[The home now shows the update button and the same small header buttons as a space, and they respond to clicks. The chat bar matches the toolbar's height, the chat panel no longer has a menu, and + offers Photo and File. Pasted pictures, PDFs and files attach to your message, and while dictating you can discard, stop, or send.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-205/Margin-1.3.0-205.dmg" length="56549391" type="application/octet-stream" sparkle:edSignature="n+HjYRr+xI8/pu3i4NT3ROFv0pAY7btZe/2E137q9L03cYCztRJBeutKYwIQzVD8xV/L3SG9EQLHEHS25YLuAw=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-206/Margin-1.3.0-206.dmg" length="56616518" type="application/octet-stream" sparkle:edSignature="HzbFqqzHpByhtAsr8BkCfS1h6nWkaymv/h5jc7gGSh4FfHHZrUuRGvlamIZlsnDYkEujV8W+iTTshTOIJzARAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fHPOb+AyTJQopz6mm6rPYEc5WTN9Yx56RWQVqY7S6fM/P6NXPQ0viEu1DgRW37KnG4cZdUfaXlYuZf2HwUe+Cw==
-length: 1450
+edSignature: ixmrlyv2/4ii808W4x6uZGREBk6AKG4sgHmdhrZ0uLZXNUarqXtug4lwt41PVU/g+K6mRpoZo55axNV6v16hBA==
+length: 1514
 -->
