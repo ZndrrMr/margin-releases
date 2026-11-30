@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Mon, 30 Nov 2026 12:49:54 -0500</pubDate>
+            <pubDate>Mon, 30 Nov 2026 16:47:17 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>206</sparkle:version>
+            <sparkle:version>207</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[The home now shows the update button and the same small header buttons as a space, and they respond to clicks. The chat bar matches the toolbar's height, the chat panel no longer has a menu, and + offers Photo and File. Pasted pictures, PDFs and files attach to your message, and while dictating you can discard, stop, or send.
+            <description sparkle:format="plain-text"><![CDATA[The chat panel's message bar now sits cleanly inside the panel with matching rounded corners, the down button closes the chat even while you're typing, the panel lines up with the toolbar and reaches closer to the top of the window, and the empty chat no longer shows suggested prompts.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-206/Margin-1.3.0-206.dmg" length="56616518" type="application/octet-stream" sparkle:edSignature="HzbFqqzHpByhtAsr8BkCfS1h6nWkaymv/h5jc7gGSh4FfHHZrUuRGvlamIZlsnDYkEujV8W+iTTshTOIJzARAQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-207/Margin-1.3.0-207.dmg" length="56609806" type="application/octet-stream" sparkle:edSignature="7Lcjl4j7zjSvzvavQTYMhCLCR+80C8EC/YDdvZwNH8iRj3pYuqIskZeZcLXAqnCPNWQ4SWRfblk8NYGbQZiIDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ixmrlyv2/4ii808W4x6uZGREBk6AKG4sgHmdhrZ0uLZXNUarqXtug4lwt41PVU/g+K6mRpoZo55axNV6v16hBA==
-length: 1514
+edSignature: qzmxo8hl1IoEFh/uCDtlKXLECQj+jODSAQlI2vH5QjjQoWGmxhBXG5BkClrYj5AYD79u+Z7pP8QT1rj9RmJYDg==
+length: 1473
 -->
