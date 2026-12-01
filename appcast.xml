@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Tue, 01 Dec 2026 00:32:05 -0500</pubDate>
+            <pubDate>Tue, 01 Dec 2026 02:35:11 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>209</sparkle:version>
+            <sparkle:version>210</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Margin's AI now works on your board the way a collaborator does: its cursor and a pill naming each step glide to what it reads and makes, new cards appear highlighted and fill in, and it says Done! when it finishes. It never moves your view; when it works out of view, its cursor waits at the edge of the canvas, pointing at the work. Click the cursor to go there.
+            <description sparkle:format="plain-text"><![CDATA[Margin's chat can now be your conversation with your own agent: once your agent is connected in Settings, the chat is the same conversation you have with it anywhere else, streaming as it works, with the workers it runs listed under its name. On a review space, circle or write on what your agent sent, and one tap sends those marks back to it.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-209/Margin-1.3.0-209.dmg" length="57070174" type="application/octet-stream" sparkle:edSignature="Q7vrqpDXJc2ideaqXnIVYfuDYcvQOXG4GoUOZ4nfo8B1aQqAVaWkoNgUJOpe06P8GIgX3d69WgmXXCRhG/d6Dg=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-210/Margin-1.3.0-210.dmg" length="57981935" type="application/octet-stream" sparkle:edSignature="IJ70gpsFeUMeYW4rRQwpM9X7GOGQZGeeYDysHKdsV+9ekkXoxysVlMX2HCmZU5su2rRUBakWhfSmK6849aQBCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: oo28RVpsmcAudqKmsKScw/q972h6ifSNv3BWjocQEKPy47bqyFGTxodXcI+MCac9+8jY0eKmltLYmItsRlrQBw==
-length: 1551
+edSignature: GAHfS4U62HOdL9xJogJM31TChXitm8uzo5bUtOi4jWgJ11dC51Xk3jkA8NuERYqQ2GJ0ePjYynjF0sg+e/FSCg==
+length: 1531
 -->
