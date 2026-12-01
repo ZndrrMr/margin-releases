@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Tue, 01 Dec 2026 16:24:42 -0500</pubDate>
+            <pubDate>Tue, 01 Dec 2026 17:50:04 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>213</sparkle:version>
+            <sparkle:version>214</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Margin's chat can now tidy a space for you, keeping what belongs together side by side with nothing overlapping, read your handwriting and do something with it, and move an AI answer into a space in another workspace along with its conversation. Updating Margin no longer disconnects it from your own agent, asking about a note no longer opens it for typing, and answers land right beside the thought they answer.
+            <description sparkle:format="plain-text"><![CDATA[Asking about a note no longer opens it for typing, Margin's own chat works again while your agent answers questions on your boards, and an agent's project update is never filed twice.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-213/Margin-1.3.0-213.dmg" length="58254216" type="application/octet-stream" sparkle:edSignature="uBLV+N6Y2WfBKsEun0Yl/Ydmm5EzgRe/XMqJpDU5YduS61sq8p+T9mjarzU7kX3Rt9XMBeUAYcemOSNT8aM7Dg=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-214/Margin-1.3.0-214.dmg" length="58267759" type="application/octet-stream" sparkle:edSignature="MvuphrVKvm9DWpON+og4+2ly5iKBjYLTYyrvML246bS8nFLYHAv9Hz0DNVUI0bzqEWWF6oTt0gvtzl0WUjoeCw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: cByuc7QXVTU5yOHNQvdvHZxqgScIqekJ2Q8ngkfw8vYlKcqDf3aHQz0cLdzZ1uNVKml9QpueyrkiFtxD/VwjAg==
-length: 1600
+edSignature: 0vK2VdT5U6OOHSHJguBTre/thcdFkWUKfJrkmAfgahjHEWpRvmgwV6ys6UFMUnSBREMZ1m2a8reCdv1uNLpcBA==
+length: 1370
 -->
