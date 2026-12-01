@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Tue, 01 Dec 2026 15:04:32 -0500</pubDate>
+            <pubDate>Tue, 01 Dec 2026 16:24:42 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>212</sparkle:version>
+            <sparkle:version>213</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[When your agent finishes work for a project, such as a website change, it now puts what changed, the preview link and sharp desktop and phone screenshots into that project's space without being asked, and preview links it sends keep working after it is done. Answers show their own titles in outlines and search instead of "Reading your thought".
+            <description sparkle:format="plain-text"><![CDATA[Margin's chat can now tidy a space for you, keeping what belongs together side by side with nothing overlapping, read your handwriting and do something with it, and move an AI answer into a space in another workspace along with its conversation. Updating Margin no longer disconnects it from your own agent, asking about a note no longer opens it for typing, and answers land right beside the thought they answer.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-212/Margin-1.3.0-212.dmg" length="58080377" type="application/octet-stream" sparkle:edSignature="v+Vie54PKCb27F6+j01VpHw1oKC1ugZVPEU+aZvgPB8mNyewCd74faWxUdLhweTCqD99sCEIaiq3UugB5EZhCw=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-213/Margin-1.3.0-213.dmg" length="58254216" type="application/octet-stream" sparkle:edSignature="uBLV+N6Y2WfBKsEun0Yl/Ydmm5EzgRe/XMqJpDU5YduS61sq8p+T9mjarzU7kX3Rt9XMBeUAYcemOSNT8aM7Dg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /IiPlz7bvA68uZxHWztmaiEr4Aagu6RI7KcxGp/AauegyKpUZGTpW8ZyaOzRGYSTdONVIIqee9UeCZJ0De1iCQ==
-length: 1533
+edSignature: cByuc7QXVTU5yOHNQvdvHZxqgScIqekJ2Q8ngkfw8vYlKcqDf3aHQz0cLdzZ1uNVKml9QpueyrkiFtxD/VwjAg==
+length: 1600
 -->
