@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Mon, 30 Nov 2026 21:00:55 -0500</pubDate>
+            <pubDate>Tue, 01 Dec 2026 00:32:05 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>208</sparkle:version>
+            <sparkle:version>209</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Pictures in the chat now open in a viewer: double-click one (or select it and press Space) and it grows over the chat. Pinch to zoom, use the arrow keys to move between pictures, and press Esc to close. You can share or save a picture from there.
+            <description sparkle:format="plain-text"><![CDATA[Margin's AI now works on your board the way a collaborator does: its cursor and a pill naming each step glide to what it reads and makes, new cards appear highlighted and fill in, and it says Done! when it finishes. It never moves your view; when it works out of view, its cursor waits at the edge of the canvas, pointing at the work. Click the cursor to go there.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-208/Margin-1.3.0-208.dmg" length="56770321" type="application/octet-stream" sparkle:edSignature="L4YwBuw0FUoQJMh5G1ioGZTx4nGxXODDXYjD8VddDjCeLjKKkfb04A5DmauvmuMFrPCz1gZaSM9X5N2WQy9WAA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-209/Margin-1.3.0-209.dmg" length="57070174" type="application/octet-stream" sparkle:edSignature="Q7vrqpDXJc2ideaqXnIVYfuDYcvQOXG4GoUOZ4nfo8B1aQqAVaWkoNgUJOpe06P8GIgX3d69WgmXXCRhG/d6Dg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Np06yGymmv2K9TKBTN8KvtVzgQganoxx/ZZwjFhpJjDOghRl0dfhjpnHOUnT5zETVs/8F9vo4bLnx2s/dkrmAQ==
-length: 1433
+edSignature: oo28RVpsmcAudqKmsKScw/q972h6ifSNv3BWjocQEKPy47bqyFGTxodXcI+MCac9+8jY0eKmltLYmItsRlrQBw==
+length: 1551
 -->
