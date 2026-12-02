@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Tue, 01 Dec 2026 22:46:14 -0500</pubDate>
+            <pubDate>Wed, 02 Dec 2026 02:45:48 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>216</sparkle:version>
+            <sparkle:version>217</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Writing with Apple Pencil stays smooth on large libraries: Margin no longer redraws the whole library in the pauses between words.
+            <description sparkle:format="plain-text"><![CDATA[Settings are now full pages in the style of ChatGPT, the back button sits on the same glass as the palette, and the pen has a pressure toggle. The Update button on the home screen should now install updates like the one inside a space.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-216/Margin-1.3.0-216.dmg" length="58580288" type="application/octet-stream" sparkle:edSignature="iQ92zpjLIbhMIberpwcOUa8bEPQU0QHUhUJVog+TUtq6xx7mXPnVnPNIuUPmFTId7KPQ5c9smGXzMO/JbTtgBQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-217/Margin-1.3.0-217.dmg" length="58720692" type="application/octet-stream" sparkle:edSignature="Y6KQFyvSoSXTfqTCuXEQnA1yqOCOfSvWci8u/VMaKHFbA5wwjBmbI8dgywGw4N9Z+1M34upKwESzrHJCsXEwDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3jGVYYvmKJqvDezrZ4Bj0lyGUAEAhu00Lhkh/Ybyxx21K3aes2vJ3niZA764SP86imMjmm4UbCPDuU1nAmeaCQ==
-length: 1317
+edSignature: Ed3Q4kjSPgzR7OXBXeqNtJyXsQzLkiGjVB91qcU6PAp8Ftsopa9NL3qogNsXGf7FYb6UuBUgB+AmfF4jokMCBA==
+length: 1422
 -->
