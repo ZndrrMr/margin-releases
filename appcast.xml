@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Wed, 02 Dec 2026 05:04:20 -0500</pubDate>
+            <pubDate>Wed, 02 Dec 2026 07:41:26 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>218</sparkle:version>
+            <sparkle:version>219</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[The home is now a single canvas: the bottom shelf is gone and every space sits on the home, with undo, redo, search and a separate + at the top. Card menus keep their place while open, and Copy is now Copy card. Theo and the chat can move items to your inbox, undoable in one step. When Theo or Margin's chat mentions one of your spaces, its name is a link: tap it to go there.
+            <description sparkle:format="plain-text"><![CDATA[The home is now a desk of ways back in. Continue shows the spaces you were just in, newest first, each with the path you took to get there, and opening one zooms in through each level along that path. Starred keeps the spaces you star, from wherever you starred them; star a space from its title menu. Type in the bar to find spaces and cards as you type, and tap a result to go straight to it. Send from the home to ask in a fresh chat, with earlier chats a tap away.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-218/Margin-1.3.0-218.dmg" length="58931001" type="application/octet-stream" sparkle:edSignature="T24vxuII7qh/R2nKJonkwYljx6R6DLPUcCYAhwZL0ncrxcHqY43dx40m4fLk0SDJVWn4M+WpAuLOn5zNGkxODA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-219/Margin-1.3.0-219.dmg" length="59311928" type="application/octet-stream" sparkle:edSignature="uUdrOsvc+FnVt8yiFjajFh5eZ0VHQm8tBUbPQygRv5o0PKAqTfm/OgyyS1JCycEqkLjH2+5AAeUrolx8bSyLBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NLpqZ811bCDFhVjYMILKZDYpvH7b7or/X8e5giMr75uMRuzDU8f1kmMJWHwi1SEz2UDJ5K+uAUAwQlEkgypgCA==
-length: 1564
+edSignature: V4zTBSvQ4HHQNG+mNuyAehkAyHe44u0psc9h5Re/Bxdx0Dasc7LOk91/awg6oYA1fmFOBBsWS6mJbMBh7bGVBA==
+length: 1655
 -->
