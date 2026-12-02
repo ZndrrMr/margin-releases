@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Wed, 02 Dec 2026 07:41:26 -0500</pubDate>
+            <pubDate>Wed, 02 Dec 2026 16:05:42 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>219</sparkle:version>
+            <sparkle:version>220</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[The home is now a desk of ways back in. Continue shows the spaces you were just in, newest first, each with the path you took to get there, and opening one zooms in through each level along that path. Starred keeps the spaces you star, from wherever you starred them; star a space from its title menu. Type in the bar to find spaces and cards as you type, and tap a result to go straight to it. Send from the home to ask in a fresh chat, with earlier chats a tap away.
+            <description sparkle:format="plain-text"><![CDATA[Pictures of your spaces now show their AI answers' text. Typing in the home's Find or ask bar stays instant, however much you type. Sending from the home shows your message and that Margin is working right away, and you can scroll back up past your message once the answer is in. On the Mac, the home now has the same window as a space, and its profile and More buttons work. The separate search button is gone: type in Find or ask, or press Command-F. Continue now follows you across your devices.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-219/Margin-1.3.0-219.dmg" length="59311928" type="application/octet-stream" sparkle:edSignature="uUdrOsvc+FnVt8yiFjajFh5eZ0VHQm8tBUbPQygRv5o0PKAqTfm/OgyyS1JCycEqkLjH2+5AAeUrolx8bSyLBw=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-220/Margin-1.3.0-220.dmg" length="59414740" type="application/octet-stream" sparkle:edSignature="MCbr4ig3WDVrSUH7/9DuoK3cwYVXAELXUfOr+cYXaR77B7EVsYKGB+T1u1kYIdCivsvtAAeVBGA94L34PjikAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: V4zTBSvQ4HHQNG+mNuyAehkAyHe44u0psc9h5Re/Bxdx0Dasc7LOk91/awg6oYA1fmFOBBsWS6mJbMBh7bGVBA==
-length: 1655
+edSignature: 2te2XEgDxIdq0J6mb6T1oCjC3e6oy2WfjxYFQ5AZm3aEb2eR/OBj9dIxaltqmOcoN4n/shWSqRBQk62aQm5DAA==
+length: 1685
 -->
