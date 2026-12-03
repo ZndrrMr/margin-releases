@@ -5,17 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Wed, 02 Dec 2026 16:05:42 -0500</pubDate>
+            <pubDate>Thu, 03 Dec 2026 08:51:48 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>220</sparkle:version>
+            <sparkle:version>221</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Pictures of your spaces now show their AI answers' text. Typing in the home's Find or ask bar stays instant, however much you type. Sending from the home shows your message and that Margin is working right away, and you can scroll back up past your message once the answer is in. On the Mac, the home now has the same window as a space, and its profile and More buttons work. The separate search button is gone: type in Find or ask, or press Command-F. Continue now follows you across your devices.
+            <description sparkle:format="plain-text"><![CDATA[Answers read cleanly: the corner flowers no longer cover any words. Notes show all their words, with their title once, and a yellow note is yellow paper. If Margin can't read your handwriting it tries again, then says so: tap to try again. On iPhone, an answer that finishes is brought to a readable size.
+Questions your agent asks show in Margin's chat; tap a choice and it goes back. Your inbox follows you into every space you own.
+PDF cards no longer lag. Writing with the Pencil and undo/redo are faster. Deleting a space keeps it whole in Recently deleted.
+Settings use Margin's colours, with a glass back button and a swipe from the left edge to go back. The Mac home's profile and More buttons answer clicks.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-220/Margin-1.3.0-220.dmg" length="59414740" type="application/octet-stream" sparkle:edSignature="MCbr4ig3WDVrSUH7/9DuoK3cwYVXAELXUfOr+cYXaR77B7EVsYKGB+T1u1kYIdCivsvtAAeVBGA94L34PjikAQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-221/Margin-1.3.0-221.dmg" length="60132230" type="application/octet-stream" sparkle:edSignature="jqYGefuM7+53dzV0ZwKCdIaG0Av8AkTa7waGvbFlMfVn2b720uiQtUobJi+T9EQDWbtc270OOTYAliQBLfX+Dg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2te2XEgDxIdq0J6mb6T1oCjC3e6oy2WfjxYFQ5AZm3aEb2eR/OBj9dIxaltqmOcoN4n/shWSqRBQk62aQm5DAA==
-length: 1685
+edSignature: kvyR+NVBDjAQgepKWXBHOis0EvUJSeNj95R9oXrRqbSQm5XKJFjTn1wF/bYq832CXs5j+cx/+6zE4ucx1JyRAA==
+length: 1903
 -->
