@@ -5,19 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Thu, 03 Dec 2026 12:25:02 -0500</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:01:49 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>222</sparkle:version>
+            <sparkle:version>223</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Margin's built-in AI can read your notes and Axis again.
-Answers always show in full: no more folded answers with a ⌄.
-A long note made by your agent is placed as big as its words, and Ask AI answers anywhere on a note you can see.
+            <description sparkle:format="plain-text"><![CDATA[Shared spaces recover within seconds when the sync server has a brief problem, instead of staying offline for five minutes (owner account).
+Everything else is the same as 222.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-222/Margin-1.3.0-222.dmg" length="60141756" type="application/octet-stream" sparkle:edSignature="4bMVhsaApJsT4KR5WRMPL9E2S9Si1jHTS5vE9zyWiLksuVQlwJm8LpFI51+sbE1acFSE4iZYQdVVs1L1yW22Ag=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-223/Margin-1.3.0-223.dmg" length="60150722" type="application/octet-stream" sparkle:edSignature="DpEXJ8VHeZ5YxwwgiPKza3KnmbyQ1jQpnoROcP3q3wsQcvgplV8hMqH+iU8kVrs3xzD2Rhb6NEj6fyBsdSdQBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yYTiD9npIC15H09YlP3rw3zPSFct2Y480I4hXPAaTxcigwRBysbMaEC2i1OfqLG9OfIXgjhDodCEOpfWDwE2CA==
-length: 1420
+edSignature: vsqnUkXNj3KCrz47x4LxIfJLAZmvBG+4zUNlrld3xGClVAQ2caBOfu4wwlFGey77LysoNbso4PojlADr/3EqAQ==
+length: 1362
 -->
