@@ -5,22 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Thu, 03 Dec 2026 17:36:06 -0500</pubDate>
+            <pubDate>Thu, 03 Dec 2026 20:37:24 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>224</sparkle:version>
+            <sparkle:version>225</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[In the chat on a Mac, typing, pasting and dictation go into the chat, and screenshots, pictures and PDFs dragged or pasted in are attached.
-A long answer in the chat can be scrolled to its last line while you write a long message.
-A note is as tall as its words. Make one shorter yourself and it keeps your size, with a ⌄ to open it again.
-The chat shows only you and your agent: no worker list and no internal reminders.
-The chat no longer shows on top of Settings opened from a space.
-When the sync server turns down a change, Margin waits instead of sending it again and again, and keeps receiving your other devices' changes meanwhile.
+            <description sparkle:format="plain-text"><![CDATA[Sync improvements for very large spaces, in testing on the owner's account; imported PDF text is stored more compactly there.
+Everything else is the same as 224.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-224/Margin-1.3.0-224.dmg" length="60064969" type="application/octet-stream" sparkle:edSignature="/BOkmrfKMK3o0vOO++tzbw9CS2y4229CgCz0L2UQqDuz08Nirtn3gR4gPr7UnxNvbYqkJG5EE5A4L9M7VvPqAw=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-225/Margin-1.3.0-225.dmg" length="60417346" type="application/octet-stream" sparkle:edSignature="1pU6d6uY3nv6dsS9KCjhyZUJa5qj+V/mdKCEz0nQNgUYEpsGtLFeLOcU0gkEZmEH6zmRhP43DOB+dEOSKYxODQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ImalExfTrmrpR5XLuEfLdwm4aYCSmZ/AC6UrJc/b4jDRs8oAPHott/jsXjYci5fM8xE5Xb7riqya5dDNVgJzAw==
-length: 1828
+edSignature: D3Hf5k4dnycOWLLeFAp8e3T1ltd8QpavQE5qkIzhpEs2S4/qakVqD60vZVo7/FQtxcDnayQFEETDcp0ioYsAAg==
+length: 1348
 -->
