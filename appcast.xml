@@ -5,18 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Thu, 03 Dec 2026 21:11:25 -0500</pubDate>
+            <pubDate>Thu, 03 Dec 2026 23:19:03 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>226</sparkle:version>
+            <sparkle:version>227</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Sync improvements for very large spaces, in testing on the owner's account.
-Everything else is the same as 225.
+            <description sparkle:format="plain-text"><![CDATA[Sync improvements for very large spaces, in testing on the owner's account: faster media transfers and fewer background checks.
+Everything else is the same as 226.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-226/Margin-1.3.0-226.dmg" length="60428079" type="application/octet-stream" sparkle:edSignature="APsc8MMuUNT0+5FkSYKx7VV2LvKxZXBujbH3TVFDLXMB4uzDyr5TBAgrVCZ4bIoikSB05Gm4MbOC5+2cPFE+AA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-227/Margin-1.3.0-227.dmg" length="60428603" type="application/octet-stream" sparkle:edSignature="oAj3Ov+AFMMLQoN8lh8+FLRLl5QVg+pwcnoZ6OLFCrbGlVu3f5hdrU4j7zZ5YMZHjBzzMxgYdtqnJQn75vOuCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: tHVbmpN2GjYPnXbWX3S8Ssar6wTQ93sgBO+Zltf2pajUeResRq96Q2ToPRVQtEO7+ZBpdPefUgzSpiQkUGtPDQ==
-length: 1298
+edSignature: cN+zLBudXjkUmHqB4SKcheRKF0usm2MPwB2uxy6i31dUNPHWhSKzh+gZsJJJtT8Fs2anHAvFUFITPCpOuL4SAA==
+length: 1350
 -->
