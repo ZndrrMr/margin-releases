@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Fri, 04 Dec 2026 00:20:50 -0500</pubDate>
+            <pubDate>Fri, 04 Dec 2026 05:06:19 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>228</sparkle:version>
+            <sparkle:version>229</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Sync improvements for very large spaces, in testing on the owner's account: media from other devices arrives reliably and sooner.
-Everything else is the same as 227.
+            <description sparkle:format="plain-text"><![CDATA[Voice notes: talk for as long as you like and Margin keeps your words, without the ums, and files them into the right space and spot. A recording that covers several topics becomes several notes. Start one from the Voice note button, Add → Voice Note (⌥⌘V), or Dictate Here (⇧⌘D) on a board.
+Home scrolls smoothly again, and Margin opens to its wordmark while your library loads.
+AI answers survive a connection that drops before the server replies, and say what happened.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-228/Margin-1.3.0-228.dmg" length="60444757" type="application/octet-stream" sparkle:edSignature="uKbCu8x2g9JXQLXUJBIWT8l34kHHUUlYa+l7UAKpHeOBfEfoaOy7pCWgY/iJpSCPxn4wSVNpAdVbNohZSXkuCA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-229/Margin-1.3.0-229.dmg" length="61477576" type="application/octet-stream" sparkle:edSignature="oErmBxqQbxvAQbjuozzPzqLukWFPcpTSyXPpQuPlvaxYRWq3rCtP9VrB3inUVAIc6Ka+Mk8FQmsemgRnKeU6Aw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EAyo3cLPcHIFmsIG/66yFwguNYOHOVtKt2P+lRI84/L1TpWh5FNXjfciYA58CWU/JUILN6ZMRtTdbS6osU1BDA==
-length: 1352
+edSignature: 7eQCJfqjk8Xq28oUp9TmEeHMC+nIgUSQiG9JaqDEcCGU7VVdiNOfc1+hmvKmEBStssENP9FXUeWFFXF3ZuH8Bw==
+length: 1669
 -->
