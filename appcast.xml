@@ -5,18 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Sat, 05 Dec 2026 02:45:41 -0500</pubDate>
+            <pubDate>Sat, 05 Dec 2026 15:09:47 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>232</sparkle:version>
+            <sparkle:version>233</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Math typesets logic notation: ⊢, ⊨, □, ◇, ⟹, ∴, ∄, ∅ and the rest of first-order and modal logic now draw as symbols instead of code.
-An equation with one command Margin does not know still draws; only that command shows as its name.
+            <description sparkle:format="plain-text"><![CDATA[Apple Pencil Pro: squeeze switches straight to Canvas AI, or to the tool you choose in Settings › App › Squeeze switches to; squeeze again to go back. No more tool wheel.
+Partial eraser: choose Erases › Part of a stroke in the eraser's options to erase only what the tip touches. One undo puts the whole stroke back.
+Erasing on busy boards saves much faster: only the strokes you erased are saved again.
+The canvas guides menu stays open while you choose a guide and its size.
+A photo's hold menu keeps its place when you scroll it.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-232/Margin-1.3.0-232.dmg" length="62059132" type="application/octet-stream" sparkle:edSignature="Q21iy63ZRPmVZbOrn3/8Oqg8eKegrTG4bZU1rgXqNnw0N4iE+dGj4WIkiohhMLw/myShpX7eUFbWgTG/2dgrCg=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-233/Margin-1.3.0-233.dmg" length="62191422" type="application/octet-stream" sparkle:edSignature="VgwUIW7RLji3rpVHqO3VMQ60Ifj8EFs1hEqd6r72f5AL0laP/f9oDvDk069Z86IEkPajht8UtXionR7UkW1WCw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PERc72QKwTQoHvAmJqpIYuLnJoCMyTVFKYrj/MSuYnM4TTnqWfOK+rO9qFWCDQGabyVTyI2dPYWO5fnjNjY6AQ==
-length: 1436
+edSignature: 07WB4yLupu1IbGUzgxStin+/Kf1NSEBcN+JPXXFVzcHVwRYywEncZ2d1faGm6SipL+HEXZZaYhi9J9l0Ta75Dg==
+length: 1725
 -->
