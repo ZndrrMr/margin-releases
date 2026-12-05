@@ -5,21 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Fri, 04 Dec 2026 19:36:04 -0500</pubDate>
+            <pubDate>Sat, 05 Dec 2026 02:45:41 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>231</sparkle:version>
+            <sparkle:version>232</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Gray notes are quieter: no card, just their words, for labels and context. Notes you colored gray before keep their card.
-A new None color makes a note plain again.
-Plain notes sit on a slightly lighter card with a fine edge.
-Connectors can point the way: an arrow ends in a dot on the card it points to.
-Dark mode reads better: red and yellow notes keep their color, and gray notes stay cardless when you zoom out.
+            <description sparkle:format="plain-text"><![CDATA[Math typesets logic notation: ⊢, ⊨, □, ◇, ⟹, ∴, ∄, ∅ and the rest of first-order and modal logic now draw as symbols instead of code.
+An equation with one command Margin does not know still draws; only that command shows as its name.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-231/Margin-1.3.0-231.dmg" length="62037018" type="application/octet-stream" sparkle:edSignature="7Of8LAB3E5vUXBeWQixkbMqF5PF1GJ/ss/X6UpTsZGi9WZWejQOcKdI7LgQpc0IroFjnOC2vVtew/SVK3T/2AQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-232/Margin-1.3.0-232.dmg" length="62059132" type="application/octet-stream" sparkle:edSignature="Q21iy63ZRPmVZbOrn3/8Oqg8eKegrTG4bZU1rgXqNnw0N4iE+dGj4WIkiohhMLw/myShpX7eUFbWgTG/2dgrCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: E80r5OptFUsbVOEQYlzuEAxLGfnQZ5OvLnF6YrNTSSK5bXxV2u5sflXr7XKr0MQjx2rz8/mCCmSq67BH4o5nBQ==
-length: 1602
+edSignature: PERc72QKwTQoHvAmJqpIYuLnJoCMyTVFKYrj/MSuYnM4TTnqWfOK+rO9qFWCDQGabyVTyI2dPYWO5fnjNjY6AQ==
+length: 1436
 -->
