@@ -5,19 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Sat, 05 Dec 2026 23:34:49 -0500</pubDate>
+            <pubDate>Sun, 06 Dec 2026 04:19:29 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>235</sparkle:version>
+            <sparkle:version>236</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Your iPad and Mac show each other live when the same space is open: each other's cursor, ink as it is written, and cards gliding while they are dragged or resized.
-When an agent works through the Mac mini, your other devices see its cursor, its steps and Done! as they happen.
-A Mac's right-click card menu no longer reloads while it is open.
+            <description sparkle:format="plain-text"><![CDATA[Search finds your handwriting: find in a space marks the words you wrote, and the Spaces find box lists "written on" results and opens the space on them.
+Untitled spaces get a short name from what you wrote in them, typed or by hand; a name you give is never replaced, and one undo puts "Untitled space" back.
+Agents put their notes, links and pictures straight onto the board, so your inbox no longer flashes while they work.
+Agents can see part of a board as you do, to check your handwritten work quickly.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-235/Margin-1.3.0-235.dmg" length="62552387" type="application/octet-stream" sparkle:edSignature="W9fVEGG5urntxFWKN6Q1sbtO77YJfqo5RhVvSGLiucwZJag4HmbE7MpswZGcFZYtbtRszq8k9hJdbcpBjQFyCA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-236/Margin-1.3.0-236.dmg" length="62676386" type="application/octet-stream" sparkle:edSignature="7AtZIuOpW4pZecsaKTpne4CBdkcsHjEUGyIsPv1tkbBYU1bHrJqZdeJl0AOzMA5rEq7/G6qMiOIMJoFxM7fKDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rV4u9OjnRpR8gkTvGhQTumM0WIyWoziZC8Sc64ZMQ0WK8JOiUMGK8m6WPOw09LsJkD7lUPh4kpXVJ8xi0yJsCA==
-length: 1529
+edSignature: dUYHucYxVWttQMkHigDG8DJJz5YO/48rz6/S7pRJ06H+WMYt0vfOc/OvPMHvW/hDVt0GC6OsFFO153y04w78BA==
+length: 1695
 -->
