@@ -5,19 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Mon, 07 Dec 2026 06:13:59 -0500</pubDate>
+            <pubDate>Mon, 07 Dec 2026 10:42:25 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>237</sparkle:version>
+            <sparkle:version>238</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Faster, steadier checks behind every build.
-Margin's Theo chat can now do everything the OpenClaw Control UI can (after a one-time approval per device).
-Spaces now name themselves once there's enough in them and you've moved on, including picture- and video-heavy spaces.
+            <description sparkle:format="plain-text"><![CDATA[Margin no longer freezes on the Mac when the Theo chat is open while boards change.
+Spaces are only named with words that are actually in them.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-237/Margin-1.3.0-237.dmg" length="62767537" type="application/octet-stream" sparkle:edSignature="Oo/WReasHnO+PtJ+nz/HtdFQP6+NyWJc6iRw9ZG7hdhpTuBdxf0T/cNWpuTeQ75vYNS6ROZ63iQHxHyRzL3bDQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-238/Margin-1.3.0-238.dmg" length="62812689" type="application/octet-stream" sparkle:edSignature="z9E37mXHSlN+P/hqWAsWlNQh+QWlUHhQR1AVM18gks0UFaRCGEn/BbUH/7D3itgdW97/ERA7bU4DuDhIFC7pDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +vpgbWNGvppAzjFD9gdp10ezYGuD4lb9qn6nW1ug7MrEppCvRrX9ZUjlTZVz+KoEjDxH4bV9cXzyPvGIDO5EDQ==
-length: 1458
+edSignature: k7Dt6KLZnkhzc9crPM/LC6bOiKjCXHnAmwf5hHObc6b0gfupF6nWK1Spa3F9KWFsPkXivVF7knaLN36mNNY5BQ==
+length: 1330
 -->
