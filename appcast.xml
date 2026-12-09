@@ -5,22 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Tue, 08 Dec 2026 08:47:12 -0500</pubDate>
+            <pubDate>Wed, 09 Dec 2026 07:27:52 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>239</sparkle:version>
+            <sparkle:version>240</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Margin on the Mac stays smooth with a long Theo chat open, even when replies are rebuilt.
-The startup screen shows only the Margin logo.
-Live sync polish: no more ink flicker, live erasing, smooth Codex-style cursors, smoother incoming ink, and a fixed Collaborators screen on Mac.
-Renaming a space no longer brings up the chat bar, and the rename panel matches the rest of Margin.
-Margin's accents are now black and white everywhere, and the chat box looks right in light mode.
-Margin opens to your home almost instantly, with spaces finishing in the background.
+            <description sparkle:format="plain-text"><![CDATA[Signing out and sign-in outages are handled more safely when Margin opens instantly.
+Margin no longer freezes on the Mac while scrolling the Theo chat.
+Theo's cursor now shows up on your other devices while it works on a board.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-239/Margin-1.3.0-239.dmg" length="63231386" type="application/octet-stream" sparkle:edSignature="o5pnYoJtSnuc2i4dndX9WUtSb8ysJmXqteY8eB21zGR0jlQkCeISomT+K7DMp5ykRwK+ca3029UhKipEYosEAw=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-240/Margin-1.3.0-240.dmg" length="63263055" type="application/octet-stream" sparkle:edSignature="rdS0Uy4WyvGqdUgh/2sHjgZDSbCOYCzNrQjO0mPBddmC45ewVILKWaxh5v+owoLQLLA2vY0bzr9Pvq22GAljDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: toBWTwgzGRsXalPvVoeK0I7doBOOQYC0Sr1dqDol2s4789jw0DnfMYCMwFjOY9E6hlWEuJ+ne1K1G2vFoM41Ag==
-length: 1750
+edSignature: W2Cxx2HXMxqEC4WnEV2R3oWpE7A2u7XBo/wtYgI7o/vm1k1zF2aboP8RrokaSEkY0n+ftamgT/sd7DTIr5YLDg==
+length: 1414
 -->
