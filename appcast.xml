@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Sat, 12 Dec 2026 05:40:39 -0500</pubDate>
+            <pubDate>Sat, 12 Dec 2026 08:54:26 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>242</sparkle:version>
+            <sparkle:version>243</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Pages full of screenshots and spaces pan and zoom smoothly again.
+            <description sparkle:format="plain-text"><![CDATA[Notes start small and grow as you type, settle into a tidy card, resize from the corners, and a long-press on empty canvas makes a new one.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-242/Margin-1.3.0-242.dmg" length="64658113" type="application/octet-stream" sparkle:edSignature="POFB42T1e0bbmvX30zPont6F7VywJLf3kQlwQcjR2Yne2D0U+AAnho8HP7ibhcXGiRXC2uf6rzJ8h2YhIWiuCA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-243/Margin-1.3.0-243.dmg" length="64800788" type="application/octet-stream" sparkle:edSignature="vkwSYlOwP+7mVOk5siSZyzj/jobC8K6UwxyfPaFNVizkD7WaBem7TzZv/Jt7h7d/7YbaS18jq9ukZkyci4sMDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bUI16QQVhU2nAO6pe0MA9Zy3xHfEwVYGIHl6qqV4layCW+iv5RhDBAE1o1uJcSQqQD26ElrK1E4E4O/hqDwfBg==
-length: 1252
+edSignature: FjpNVfXDhV4poQggyfYYgcY38zNrkPMp5u/wn9SP5ZSsqXVRlr/EQXzBX1L0zqxx9iogMyWfLdNUfhZ/rx7CCA==
+length: 1326
 -->
