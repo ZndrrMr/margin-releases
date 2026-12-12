@@ -5,17 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Sat, 12 Dec 2026 08:54:26 -0500</pubDate>
+            <pubDate>Sat, 12 Dec 2026 18:53:47 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>243</sparkle:version>
+            <sparkle:version>244</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Notes start small and grow as you type, settle into a tidy card, resize from the corners, and a long-press on empty canvas makes a new one.
+            <description sparkle:format="plain-text"><![CDATA[Margin now keeps track of your account's storage, says plainly when a photo or file can't be added, and never lets one refused file stop your other changes from saving; bigger spaces open up once all your devices have this update.
+Margin on Apple Watch: tap Capture Idea, say it out loud, and it lands in your Inbox, transcribed.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-243/Margin-1.3.0-243.dmg" length="64800788" type="application/octet-stream" sparkle:edSignature="vkwSYlOwP+7mVOk5siSZyzj/jobC8K6UwxyfPaFNVizkD7WaBem7TzZv/Jt7h7d/7YbaS18jq9ukZkyci4sMDQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-244/Margin-1.3.0-244.dmg" length="65012094" type="application/octet-stream" sparkle:edSignature="4SuWZCLfMEcz3QAsqQ9dGogNUMtycs+EgxYKtX02ivLfhZdC7vXfblFUDLkGNQ4sXdn1bcusZpsf4pOi2YmCCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FjpNVfXDhV4poQggyfYYgcY38zNrkPMp5u/wn9SP5ZSsqXVRlr/EQXzBX1L0zqxx9iogMyWfLdNUfhZ/rx7CCA==
-length: 1326
+edSignature: TdFI72a8BzcJ0D6aKQhI0FhheXxuHCCWCD5h0eyOuC9JtJWU8WnXgZAbOsyXOAdsbvZIZ6t80uOmud9Fl7mJBA==
+length: 1516
 -->
