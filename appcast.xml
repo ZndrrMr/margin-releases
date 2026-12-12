@@ -5,20 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Thu, 10 Dec 2026 12:49:18 -0500</pubDate>
+            <pubDate>Sat, 12 Dec 2026 05:40:39 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>241</sparkle:version>
+            <sparkle:version>242</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Sign-in stays safe while Margin updates its sign-in settings.
-Tap anyone's cursor, including Theo's, to follow it around the space.
-Live voice conversation with the chat (testing for Zander's account only).
-Ink no longer blinks out and back on your other devices when Margin reconnects to sync.
+            <description sparkle:format="plain-text"><![CDATA[Pages full of screenshots and spaces pan and zoom smoothly again.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-241/Margin-1.3.0-241.dmg" length="64617267" type="application/octet-stream" sparkle:edSignature="780dSx4RUCTMjjr4S6JRBKBK9o1UMAH7krqDvunahGIb7uRqOaSAxGQLnkus0YAzdRLcF6SL1XNrpVstlGasCg=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-242/Margin-1.3.0-242.dmg" length="64658113" type="application/octet-stream" sparkle:edSignature="POFB42T1e0bbmvX30zPont6F7VywJLf3kQlwQcjR2Yne2D0U+AAnho8HP7ibhcXGiRXC2uf6rzJ8h2YhIWiuCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HZOOsLxM0v8EXGUQai+cwFf6Yy5FOWlAD7lq/WJ7VnXXpC0waJnxHlwAqRifO7kA1FvLs+qbx/XIXq0W1t9BCg==
-length: 1481
+edSignature: bUI16QQVhU2nAO6pe0MA9Zy3xHfEwVYGIHl6qqV4layCW+iv5RhDBAE1o1uJcSQqQD26ElrK1E4E4O/hqDwfBg==
+length: 1252
 -->
