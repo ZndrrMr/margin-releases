@@ -5,24 +5,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.0</title>
-            <pubDate>Sun, 13 Dec 2026 07:59:31 -0500</pubDate>
+            <pubDate>Mon, 14 Dec 2026 20:12:48 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>246</sparkle:version>
+            <sparkle:version>247</sparkle:version>
             <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Margin on Apple Watch now works on your real watch: opening Margin on your iPhone asks once to allow voice, ideas you record (including any already waiting) land in your Inbox transcribed, Talk to Theo answers, and Settings → Watch shows how your watch is connected.
-Margin's AI is now Claude Haiku from Anthropic, with new Free, Pro and Max plans (students half off), spaces and sync for every account, a new glass look for answers, and smoother panning and zooming. If you pay for Margin on the web, the app now sends you to manage your plan there instead of offering an App Store upgrade that would bill you twice.
-A space you ask Margin's chat or agent to put inside another space now looks exactly like one you drag in, with its title and rounded corners.
-When a picture or file is too big to add, Margin keeps the shared original and says so, instead of reporting it added.
-Restoring a large backup no longer loads every picture and file at once, and one that wouldn't fit is turned down straight away.
-Margin's check script no longer stops when an Xcode helper outlives a finished build.
-AI answers now arrive on a glass card with a soft pulse while Margin thinks, and on the Mac the chat panel can be resized to fit how you work.
-When you ask Margin's AI about your handwriting, it now also gets Margin's own reading of the writing you tapped and the writing around it, plus notes you wrote for the AI and the problem just above your question, so it checks the right work more often.
+            <description sparkle:format="plain-text"><![CDATA[On the Mac, double-click the canvas, or a note's words, and just start typing: the text box already has the cursor, and nothing you type while it opens is lost, even if the note changes on another device.
+Tap a space right after launch and it opens in about 3½ seconds instead of 14, on its own while the rest of your library loads; the whole library is ready in under 7 seconds instead of 13–16.
+Groundwork for sending a marked-up request to your own coding agent; it stays switched off until the builder service launches.
+More groundwork for sending requests to your own coding agent (links, privacy notes, retries); still switched off until the builder service launches.
+Builder groundwork: a fuller privacy note, steadier retries and a cleaner switch-off; still switched off until the builder service launches.
+Builder groundwork: links that open Margin land correctly, gentler retries, and nothing is sent while builders are off; still switched off until the builder service launches.
+Builder groundwork: builders come back quickly after you reconnect, and nothing reaches them while they're switched off; still switched off until the builder service launches.
+A behind-the-scenes check of asking about notes now covers the zoomed-out view correctly.
+The first time you open a space after launching, its space pictures and photos show sooner: they're kept between launches instead of being redrawn and decoded.
+Behind the scenes: the space pictures and photos Margin keeps between launches are now kept separately for each account and removed when an account is deleted, and a space's overview and full card each keep their own picture.
+A space you tap right after launch is shown from its saved view instead of waiting for its whole document to load.
+You can now publish a space as a public, read-only link at use-margin.com that anyone can open without an account, keep it live or update it, and unpublish it anytime; viewers can duplicate it into their own Margin.
+Selected cards now end exactly at their edges, answers appear on the side you asked from instead of cascading down, asking while reading follows the new answer, and a chat reply can go straight onto the board or into your inbox.
+Margin's check script now fails a test step that ran no test, instead of passing it.
+Live voice conversations are paused while we rebuild them; dictation still works everywhere.
+New accounts get a new welcome: sign in, say your name and what Margin is for, then try asking about a real piece of work (in Zander's own handwriting on iPad), a short hands-on tour in your first space with Done! and confetti, and one offer: Max free for 14 days, Pro, or carry on free.
+On iPad, swiping sideways inside a code block or the attachments in the chat now scrolls them instead of closing the chat.
+Margin now counts, without any of your content, which steps people finish and where they stop, so we can make it better; you can turn this off in Settings → Privacy and AI.
+Moving around big spaces is much smoother: panning and zooming no longer stutter, and pictures fade in from a soft preview instead of flashing a dark box with their file name.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-246/Margin-1.3.0-246.dmg" length="65537551" type="application/octet-stream" sparkle:edSignature="6z9qnrBtljGgkmcLR2aiXomRYhCylNGF0VL05S4GP8h9mHha/uvGjBlsC+D92lWbunfYQObf+cquw7AUvs6UDQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-247/Margin-1.3.0-247.dmg" length="73846804" type="application/octet-stream" sparkle:edSignature="KoXpi1onDZCxBSfhmn4pp0yTb42cTpqygKT8KlH5u77KMZOK7P9Gxm3cKUlqXyOHipwmICyF1nLWbmFOgnAXAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: D5AL/o/cDstd06k5PfcVioPqnIOGjMXMW/GyAoO7eRhDyp0SjUE09kTBk2vce3leIM+CR7UnLJRiHVFgx6W5BA==
-length: 2680
+edSignature: C58FwlVSo2+fR0ZfxtW9aH1HOBsfCA81eITliHH83Z6sUUaXCsJhSCuTdEwxPRUHEZRErTs4pUmu7LkA4zLXDg==
+length: 4331
 -->
