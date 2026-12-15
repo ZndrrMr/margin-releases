@@ -4,36 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Margin</title>
         <item>
-            <title>1.3.0</title>
-            <pubDate>Mon, 14 Dec 2026 20:12:48 -0500</pubDate>
+            <title>1.3.1</title>
+            <pubDate>Tue, 15 Dec 2026 18:40:31 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>247</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:version>248</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[On the Mac, double-click the canvas, or a note's words, and just start typing: the text box already has the cursor, and nothing you type while it opens is lost, even if the note changes on another device.
-Tap a space right after launch and it opens in about 3½ seconds instead of 14, on its own while the rest of your library loads; the whole library is ready in under 7 seconds instead of 13–16.
-Groundwork for sending a marked-up request to your own coding agent; it stays switched off until the builder service launches.
-More groundwork for sending requests to your own coding agent (links, privacy notes, retries); still switched off until the builder service launches.
-Builder groundwork: a fuller privacy note, steadier retries and a cleaner switch-off; still switched off until the builder service launches.
-Builder groundwork: links that open Margin land correctly, gentler retries, and nothing is sent while builders are off; still switched off until the builder service launches.
-Builder groundwork: builders come back quickly after you reconnect, and nothing reaches them while they're switched off; still switched off until the builder service launches.
-A behind-the-scenes check of asking about notes now covers the zoomed-out view correctly.
-The first time you open a space after launching, its space pictures and photos show sooner: they're kept between launches instead of being redrawn and decoded.
-Behind the scenes: the space pictures and photos Margin keeps between launches are now kept separately for each account and removed when an account is deleted, and a space's overview and full card each keep their own picture.
-A space you tap right after launch is shown from its saved view instead of waiting for its whole document to load.
-You can now publish a space as a public, read-only link at use-margin.com that anyone can open without an account, keep it live or update it, and unpublish it anytime; viewers can duplicate it into their own Margin.
-Selected cards now end exactly at their edges, answers appear on the side you asked from instead of cascading down, asking while reading follows the new answer, and a chat reply can go straight onto the board or into your inbox.
-Margin's check script now fails a test step that ran no test, instead of passing it.
-Live voice conversations are paused while we rebuild them; dictation still works everywhere.
-New accounts get a new welcome: sign in, say your name and what Margin is for, then try asking about a real piece of work (in Zander's own handwriting on iPad), a short hands-on tour in your first space with Done! and confetti, and one offer: Max free for 14 days, Pro, or carry on free.
-On iPad, swiping sideways inside a code block or the attachments in the chat now scrolls them instead of closing the chat.
-Margin now counts, without any of your content, which steps people finish and where they stop, so we can make it better; you can turn this off in Settings → Privacy and AI.
-Moving around big spaces is much smoother: panning and zooming no longer stutter, and pictures fade in from a soft preview instead of flashing a dark box with their file name.
+            <description sparkle:format="plain-text"><![CDATA[Fixed a crash that could stop a space from opening when changes arrived from another device.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.0-247/Margin-1.3.0-247.dmg" length="73846804" type="application/octet-stream" sparkle:edSignature="KoXpi1onDZCxBSfhmn4pp0yTb42cTpqygKT8KlH5u77KMZOK7P9Gxm3cKUlqXyOHipwmICyF1nLWbmFOgnAXAA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.1-248/Margin-1.3.1-248.dmg" length="73852457" type="application/octet-stream" sparkle:edSignature="FKz0zHNV4ADutFK7M9ThV+Hk/gWJXQYf0pwjZkSJQUUFDuPmKUDGFR7Un1yR1uZt02qGGM+Rn2xIF5wCYAEzBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: C58FwlVSo2+fR0ZfxtW9aH1HOBsfCA81eITliHH83Z6sUUaXCsJhSCuTdEwxPRUHEZRErTs4pUmu7LkA4zLXDg==
-length: 4331
+edSignature: +lwphMnrC4R8OECCePmxrcLcECVe655szw5uaqODKssqf5h1oeS49NlABdC/Fq9sewzZ7BAzezEbMZR+i9VhAA==
+length: 1279
 -->
