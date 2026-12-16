@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.1</title>
-            <pubDate>Tue, 15 Dec 2026 18:40:31 -0500</pubDate>
+            <pubDate>Wed, 16 Dec 2026 15:38:20 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>248</sparkle:version>
+            <sparkle:version>249</sparkle:version>
             <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Fixed a crash that could stop a space from opening when changes arrived from another device.
+            <description sparkle:format="plain-text"><![CDATA[On the Mac, the down button at the top left of the open chat closes it again, and Back at the bottom left of a space works again.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.1-248/Margin-1.3.1-248.dmg" length="73852457" type="application/octet-stream" sparkle:edSignature="FKz0zHNV4ADutFK7M9ThV+Hk/gWJXQYf0pwjZkSJQUUFDuPmKUDGFR7Un1yR1uZt02qGGM+Rn2xIF5wCYAEzBQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.1-249/Margin-1.3.1-249.dmg" length="73866322" type="application/octet-stream" sparkle:edSignature="mYUlbtBHgIpCtxsw7Hd8s2bCbMKJh/wocD9Ej7O0sh0GNPZDKZVuPyTtv7/kWyZF2ssrDQghAVCwF79XSb+UAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +lwphMnrC4R8OECCePmxrcLcECVe655szw5uaqODKssqf5h1oeS49NlABdC/Fq9sewzZ7BAzezEbMZR+i9VhAA==
-length: 1279
+edSignature: leWn/Onji5YZVYYYS7Cr5jJUoaSVCNyj/p8hRaD13+iQ9PWJq7I43GZ/f0/NHSP8JsU5XN0M91C4j4vFoUFlAw==
+length: 1316
 -->
