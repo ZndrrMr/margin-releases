@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.1</title>
-            <pubDate>Wed, 16 Dec 2026 15:38:20 -0500</pubDate>
+            <pubDate>Wed, 16 Dec 2026 15:55:40 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>249</sparkle:version>
+            <sparkle:version>250</sparkle:version>
             <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[On the Mac, the down button at the top left of the open chat closes it again, and Back at the bottom left of a space works again.
+            <description sparkle:format="plain-text"><![CDATA[On the Mac, the canvas is now pure white in light mode, like the Margin website. Notes, answers and cards keep their edges and shadows, and dark mode is unchanged.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.1-249/Margin-1.3.1-249.dmg" length="73866322" type="application/octet-stream" sparkle:edSignature="mYUlbtBHgIpCtxsw7Hd8s2bCbMKJh/wocD9Ej7O0sh0GNPZDKZVuPyTtv7/kWyZF2ssrDQghAVCwF79XSb+UAg=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.1-250/Margin-1.3.1-250.dmg" length="73865235" type="application/octet-stream" sparkle:edSignature="f20pBTFSVkHdEs6MzhkwGc65nrOlXvdFw1iUm0TZrY8/oiJ9sZVCNZaKHr3Hj9PGihXlt59ps4S0URIciDBYBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: leWn/Onji5YZVYYYS7Cr5jJUoaSVCNyj/p8hRaD13+iQ9PWJq7I43GZ/f0/NHSP8JsU5XN0M91C4j4vFoUFlAw==
-length: 1316
+edSignature: AVOfd2rSU80bK16HaxqcFANe3huodwQGIXkes74MvANunKnGVipXecqR2b+UHhWu7STZz9sHdt2G/pdEXnJxBQ==
+length: 1350
 -->
