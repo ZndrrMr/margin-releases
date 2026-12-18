@@ -5,17 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.1</title>
-            <pubDate>Wed, 16 Dec 2026 15:55:40 -0500</pubDate>
+            <pubDate>Fri, 18 Dec 2026 01:15:58 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>250</sparkle:version>
+            <sparkle:version>251</sparkle:version>
             <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[On the Mac, the canvas is now pure white in light mode, like the Margin website. Notes, answers and cards keep their edges and shadows, and dark mode is unchanged.
+            <description sparkle:format="plain-text"><![CDATA[On iPads still running iPadOS 18 (and Macs on macOS 15), one finger works on the canvas again: tap empty space to deselect, and drag to pan with the hand tool. Newer systems are unchanged.
+On the Mac, Done closes a picture you opened from the chat.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.1-250/Margin-1.3.1-250.dmg" length="73865235" type="application/octet-stream" sparkle:edSignature="f20pBTFSVkHdEs6MzhkwGc65nrOlXvdFw1iUm0TZrY8/oiJ9sZVCNZaKHr3Hj9PGihXlt59ps4S0URIciDBYBQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.1-251/Margin-1.3.1-251.dmg" length="73895914" type="application/octet-stream" sparkle:edSignature="AyOnctlvfHDV9M+Ir0sn3c8VPKJQF8/vtymQLgq20+7L7mF5Mf8anK3TcqpG0oQil43gu6aLY3NfYB7HZMCGCw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AVOfd2rSU80bK16HaxqcFANe3huodwQGIXkes74MvANunKnGVipXecqR2b+UHhWu7STZz9sHdt2G/pdEXnJxBQ==
-length: 1350
+edSignature: EZlztwnfxJ+kQORj6WT0qaWFAZfoVNTKRXtsaa78nR+ko0rUbBNFe+XlkfYpuvo1jaPhnUWH7UzFSJWOTpw1DA==
+length: 1435
 -->
