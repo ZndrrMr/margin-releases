@@ -4,19 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Margin</title>
         <item>
-            <title>1.3.1</title>
-            <pubDate>Fri, 18 Dec 2026 01:15:58 -0500</pubDate>
+            <title>1.3.2</title>
+            <pubDate>Sat, 19 Dec 2026 01:34:14 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>251</sparkle:version>
-            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:version>252</sparkle:version>
+            <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[On iPads still running iPadOS 18 (and Macs on macOS 15), one finger works on the canvas again: tap empty space to deselect, and drag to pan with the hand tool. Newer systems are unchanged.
-On the Mac, Done closes a picture you opened from the chat.
+            <description sparkle:format="plain-text"><![CDATA[Free now keeps 25 spaces (spaces inside spaces count too) with 250 MB of storage and files up to 10 MB; Pro and Max store 200 GB with files up to 180 MB; Margin keeps a canvas-quality copy of the photos and videos you add, so storage goes further; and one dictation stops after 30 minutes on every plan, with a warning a minute before and every word kept.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.1-251/Margin-1.3.1-251.dmg" length="73895914" type="application/octet-stream" sparkle:edSignature="AyOnctlvfHDV9M+Ir0sn3c8VPKJQF8/vtymQLgq20+7L7mF5Mf8anK3TcqpG0oQil43gu6aLY3NfYB7HZMCGCw=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.2-252/Margin-1.3.2-252.dmg" length="74258985" type="application/octet-stream" sparkle:edSignature="frKaPbePUs4XKZs2/RjxaM3fT7h27wOxQqW3CZ9cu0tJK6CPkWfe42/ekfspPPbLWCzDN0QFRv2qidjCzyVMBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EZlztwnfxJ+kQORj6WT0qaWFAZfoVNTKRXtsaa78nR+ko0rUbBNFe+XlkfYpuvo1jaPhnUWH7UzFSJWOTpw1DA==
-length: 1435
+edSignature: 0g5yezQx6uNAw3ieVNOvlSzy0rrTCLNItpWiXSQ+mlsLWGWR9CPBc+7KTJP85ML3YUDOzQUnc7RsDT1fHEMqBQ==
+length: 1542
 -->
