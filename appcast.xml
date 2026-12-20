@@ -4,18 +4,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Margin</title>
         <item>
-            <title>1.3.2</title>
-            <pubDate>Sat, 19 Dec 2026 01:34:14 -0500</pubDate>
+            <title>1.3.3</title>
+            <pubDate>Sun, 20 Dec 2026 10:33:46 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>252</sparkle:version>
-            <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+            <sparkle:version>253</sparkle:version>
+            <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Free now keeps 25 spaces (spaces inside spaces count too) with 250 MB of storage and files up to 10 MB; Pro and Max store 200 GB with files up to 180 MB; Margin keeps a canvas-quality copy of the photos and videos you add, so storage goes further; and one dictation stops after 30 minutes on every plan, with a warning a minute before and every word kept.
+            <description sparkle:format="plain-text"><![CDATA[Connect Claude Code, Codex, Claude Desktop or Cursor to Margin from Settings → Connect your agent: one switch, then one line to copy.
+On the home, search results no longer cover what you type, and a small Open chat button above the bar opens your chat without going into a space.
+Margin uses much less memory on the Mac: leaving a space no longer leaves its find bar behind, which had grown Margin by about a gigabyte over a long session, and answer cards no longer keep a second copy of their question.
+Margin's private usage analytics now also count when dictation is used (never what is said).
+Margin no longer quits when you delete your only space for good.
+Sign in with Apple works again on the first sign-in screen.
+On iPhone and iPad, an answer made on another device (or earlier) shows its words as soon as its space opens or you scroll to it, not an empty card; and the Message bar resting on a space is denser, so the board's words no longer show through it.
+After switching between Dark and Light, notes and the answer you are reading take the new appearance's ink right away, and light notes and answers keep a clear edge on the white canvas.
+The iPad plans screen keeps No thanks pinned under its list on every size, a PDF can be up to 180 MB when you choose it from Import, and Your account names the plan you are on.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.2-252/Margin-1.3.2-252.dmg" length="74258985" type="application/octet-stream" sparkle:edSignature="frKaPbePUs4XKZs2/RjxaM3fT7h27wOxQqW3CZ9cu0tJK6CPkWfe42/ekfspPPbLWCzDN0QFRv2qidjCzyVMBA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.3-253/Margin-1.3.3-253.dmg" length="74356141" type="application/octet-stream" sparkle:edSignature="GO9W3d0zgMwUh8n4cWeUp8xsAcR3jfJ+kVZhAmgVELoUh7Rs1bmuhyf/x3yUd48G2cmkkOSU9GAXDpzmWfpCBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0g5yezQx6uNAw3ieVNOvlSzy0rrTCLNItpWiXSQ+mlsLWGWR9CPBc+7KTJP85ML3YUDOzQUnc7RsDT1fHEMqBQ==
-length: 1542
+edSignature: PA7n6L3okFaTnc7waOER9OnfIM6fbbWXXjz6va7RZXfyHqmHKgkTKMc7aewtfPQlJ+qsj5WmmECUE4IwEoZUBg==
+length: 2520
 -->
