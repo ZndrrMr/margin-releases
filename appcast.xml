@@ -4,26 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Margin</title>
         <item>
-            <title>1.3.3</title>
-            <pubDate>Sun, 20 Dec 2026 10:33:46 -0500</pubDate>
+            <title>1.3.4</title>
+            <pubDate>Mon, 21 Dec 2026 00:01:15 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>253</sparkle:version>
-            <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+            <sparkle:version>254</sparkle:version>
+            <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Connect Claude Code, Codex, Claude Desktop or Cursor to Margin from Settings → Connect your agent: one switch, then one line to copy.
-On the home, search results no longer cover what you type, and a small Open chat button above the bar opens your chat without going into a space.
-Margin uses much less memory on the Mac: leaving a space no longer leaves its find bar behind, which had grown Margin by about a gigabyte over a long session, and answer cards no longer keep a second copy of their question.
-Margin's private usage analytics now also count when dictation is used (never what is said).
-Margin no longer quits when you delete your only space for good.
-Sign in with Apple works again on the first sign-in screen.
-On iPhone and iPad, an answer made on another device (or earlier) shows its words as soon as its space opens or you scroll to it, not an empty card; and the Message bar resting on a space is denser, so the board's words no longer show through it.
-After switching between Dark and Light, notes and the answer you are reading take the new appearance's ink right away, and light notes and answers keep a clear edge on the white canvas.
-The iPad plans screen keeps No thanks pinned under its list on every size, a PDF can be up to 180 MB when you choose it from Import, and Your account names the plan you are on.
+            <description sparkle:format="plain-text"><![CDATA[An answer's sources show as rounded chips again, with the site's icon and name (PubMed Central, or the journal's publisher for a DOI) instead of faint IDs like "(PMC5847819)", in Light and Dark; links in an answer stay readable on a Light card when the Mac is in Dark.
+In onboarding, "Where do your ideas live today?" now offers Google Docs, and "Somewhere else" replaces "Everywhere".
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.3-253/Margin-1.3.3-253.dmg" length="74356141" type="application/octet-stream" sparkle:edSignature="GO9W3d0zgMwUh8n4cWeUp8xsAcR3jfJ+kVZhAmgVELoUh7Rs1bmuhyf/x3yUd48G2cmkkOSU9GAXDpzmWfpCBg=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-254/Margin-1.3.4-254.dmg" length="74375071" type="application/octet-stream" sparkle:edSignature="so1a2Xwe+vU6A0NNMFEgJHxjWxBP7j6hebO1v85CvYj8+1zyxTERJRYxLRu0/++dGio8PtS5+q539FBl7B0tCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PA7n6L3okFaTnc7waOER9OnfIM6fbbWXXjz6va7RZXfyHqmHKgkTKMc7aewtfPQlJ+qsj5WmmECUE4IwEoZUBg==
-length: 2520
+edSignature: bnVG4gn5/8SRlSGMK3yZ4YgJWd9t87ljkTWFN0zH+sxGvbG5qoRdh0WUVthPs2WijGiTBQeh86WB19ZjXdF7DQ==
+length: 1572
 -->
