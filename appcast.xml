@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.4</title>
-            <pubDate>Wed, 23 Dec 2026 00:10:17 -0500</pubDate>
+            <pubDate>Wed, 23 Dec 2026 11:13:25 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>256</sparkle:version>
+            <sparkle:version>257</sparkle:version>
             <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[When you leave a note or press Undo right after typing, your last words are always included.
+            <description sparkle:format="plain-text"><![CDATA[Connections and settings rebuilt, new previews on Home, shorter answers beside your question, a lecture page goes along with a question, and the Mac header works again after a panel closes.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-256/Margin-1.3.4-256.dmg" length="76763379" type="application/octet-stream" sparkle:edSignature="Knbas7BEmbZJgn4IK44vpggDZ+BKZ2ocHP5AZGRpSBirQRGIJHpSGRjebD8bf3IU3CPgV2MhsGXvPLV6RPCnDA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-257/Margin-1.3.4-257.dmg" length="77699907" type="application/octet-stream" sparkle:edSignature="1zTGKZTayfjToT1lBzwLb8U3VJq24JlveUbLJxsFlbyUR5j41BcmIgG5TNh5C6Y+DwZphgHUJwJFXysmZ+T9CA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dN4PIWFcXb/qiqYNGg/AVIDTmNid2s8UlvEQ8nzWtsIRpclWaWyJmXYDzi2ogK00l5+dIn8n/XZnaLXO/1gmBg==
-length: 1279
+edSignature: gS0+fzKnBbkgVL2tudUfPbxsb5N3unmg9hb3oWHdhJzJ275G09Zew4TQNCBGyQqqdbYYFhsXsCUOhEGEkKEcBQ==
+length: 1376
 -->
