@@ -5,17 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.4</title>
-            <pubDate>Wed, 23 Dec 2026 11:50:29 -0500</pubDate>
+            <pubDate>Wed, 23 Dec 2026 20:27:50 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>258</sparkle:version>
+            <sparkle:version>259</sparkle:version>
             <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Margin opens again on the Mac with a full library: 257 could stop at the start.
+            <description sparkle:format="plain-text"><![CDATA[Lectures open at a size you can read. A note goes where you tap, and the answer stays beside the page.
+On iPhone, Ask and Done are back above the keyboard, and what you type stays in view.
+Search finds words inside your PDFs and opens the right page.
+Answers stay next to your question, and math in the chat looks like math.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-258/Margin-1.3.4-258.dmg" length="77701818" type="application/octet-stream" sparkle:edSignature="xCry/23a0yqOs/pUDqpJ2zbY9JAOCX0CKUV/z+E5XXnVrC3XQrSl4NzdA7PryzegYZV1fgpe+e1a+osOU6MHCA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-259/Margin-1.3.4-259.dmg" length="79520277" type="application/octet-stream" sparkle:edSignature="d8pj5EXB+FFzcxIwqVwpeG9CBpdg8aMvd0v8YorKZVIAHHkbXH5zF7XID/9TyAOlE5Vnelcx+KlMCpSOoETbAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: SBK1QLNUaIhC8gZ5WuyFopy4s22G0AMyUBPFfFnKTe82wzLZP8hikqCrgv3nnNL73UfLs5Fr9Ry1Ylnmo2duCg==
-length: 1266
+edSignature: IDJkmheEn/WGHOExY6DeculEcA4NP1o8s88wOWdLyr7HnEdd533K+nOt/MAhEa16kAU7Qfw5DM8vwMki8lERDg==
+length: 1511
 -->
