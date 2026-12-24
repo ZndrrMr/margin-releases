@@ -5,21 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.4</title>
-            <pubDate>Thu, 24 Dec 2026 05:33:51 -0500</pubDate>
+            <pubDate>Thu, 24 Dec 2026 09:14:39 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>260</sparkle:version>
+            <sparkle:version>261</sparkle:version>
             <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[If a change can’t be saved, Margin tells you, keeps it in a file, and goes on saving everything else.
-If your disk is full or saving stops, Margin says so at once, on the home and in every space, and the Mac asks before it quits.
-What wasn’t saved comes back: tap Bring back on the home, or look under Earlier versions in Settings.
-Moving notes and spaces is safer. What can’t be moved stays where it is, and you’re told why.
-Inviting new people is paused for now. Spaces you already share go on as before.
+            <description sparkle:format="plain-text"><![CDATA[A change you make while another device is sending its own always reaches your other devices.
+Changes Margin kept for you can be deleted, under Earlier versions in Settings. A very large space comes back too, in parts.
+After typing on a card, tap the canvas once and the keys work there again: N for a note, C to connect, Delete, Escape.
+Shapes, tables and labelled lines show as they were drawn. You can move them and change their words.
+Undo takes back your own last step, never an agent’s report.
+Home fits the iPhone with very large text.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-260/Margin-1.3.4-260.dmg" length="79883293" type="application/octet-stream" sparkle:edSignature="a3sdkuxRVhcaLTN135LDhOQ8gfp4glCZFhpN+5xtay0K5Ab6n+jJyyHC6b5CtQqU2plX/shkYaPA0z7IBQulAA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-261/Margin-1.3.4-261.dmg" length="81174464" type="application/octet-stream" sparkle:edSignature="JyVaA1Iz3RlXepJgMKfhnZVJ86XMGIJiRmKWBo1b5nILl09+yR5e9d3++7fl981N1Dd9azxhhF1I81JpIepmDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UgN9KHBf6GT0OH2S2OyYbgfzEVJYJ9BFEnlG3DDMwj4BI7TUvrfGIUjbIXkuv8ubF7DSXME1YGhJmYG2akDSAA==
-length: 1701
+edSignature: K0vp6406gocrF9/njyOhXrcWFPUqQ9Z1Nei1LR/DKAqkA4TqFOXCYY7LD7vYuI4wvUH1zZc3VjpmUuBSqOrODg==
+length: 1730
 -->
