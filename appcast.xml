@@ -5,22 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.4</title>
-            <pubDate>Thu, 24 Dec 2026 09:14:39 -0500</pubDate>
+            <pubDate>Thu, 24 Dec 2026 16:36:27 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>261</sparkle:version>
+            <sparkle:version>262</sparkle:version>
             <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[A change you make while another device is sending its own always reaches your other devices.
-Changes Margin kept for you can be deleted, under Earlier versions in Settings. A very large space comes back too, in parts.
-After typing on a card, tap the canvas once and the keys work there again: N for a note, C to connect, Delete, Escape.
-Shapes, tables and labelled lines show as they were drawn. You can move them and change their words.
-Undo takes back your own last step, never an agent’s report.
-Home fits the iPhone with very large text.
+            <description sparkle:format="plain-text"><![CDATA[Memory is built in and being tried on one account first: Margin remembers what you ask it to, and forgets it again.
+With memory on, your chat with Margin is the same on all your devices.
+Reminders are being tried on one account first: write “Remind me Friday at 9 to export the clips” in the chat, and your devices ring.
+Import from Pinterest is back, for Pinterest business accounts.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-261/Margin-1.3.4-261.dmg" length="81174464" type="application/octet-stream" sparkle:edSignature="JyVaA1Iz3RlXepJgMKfhnZVJ86XMGIJiRmKWBo1b5nILl09+yR5e9d3++7fl981N1Dd9azxhhF1I81JpIepmDQ=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-262/Margin-1.3.4-262.dmg" length="84864104" type="application/octet-stream" sparkle:edSignature="t8ScwYjYi/SAwhEtAf4zjbE+ST2r7JRSk0MWzoiJaQTY2V5/59xXFWNwsg4tjNvbFuSz4QoJQeFofjqXFYFgDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: K0vp6406gocrF9/njyOhXrcWFPUqQ9Z1Nei1LR/DKAqkA4TqFOXCYY7LD7vYuI4wvUH1zZc3VjpmUuBSqOrODg==
-length: 1730
+edSignature: k+rA02rW3wTzpjtSWdUcQp/jr7Qh+OAeOmGdceIJVvoEnn0yNqyJUhFVJmXCYMe9TbpQscqr1BoZ4YjHHDO1Dw==
+length: 1575
 -->
