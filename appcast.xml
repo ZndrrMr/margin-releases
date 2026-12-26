@@ -5,20 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.4</title>
-            <pubDate>Thu, 24 Dec 2026 16:36:27 -0500</pubDate>
+            <pubDate>Fri, 25 Dec 2026 18:47:51 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>262</sparkle:version>
+            <sparkle:version>263</sparkle:version>
             <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Memory is built in and being tried on one account first: Margin remembers what you ask it to, and forgets it again.
-With memory on, your chat with Margin is the same on all your devices.
-Reminders are being tried on one account first: write “Remind me Friday at 9 to export the clips” in the chat, and your devices ring.
-Import from Pinterest is back, for Pinterest business accounts.
+            <description sparkle:format="plain-text"><![CDATA[Reminders ring on your iPhone and iPad at their time even if you made them on the Mac and haven't opened Margin there since.
+A reminder written on the home screen shows in the chat right away; on the iPhone the chat could stay empty.
+What you mark on an answer on your iPad sits on the same words on your Mac, and small digits like Y₂ no longer leave gaps there.
+When you move an AI answer, your pen marks come along: circles, underlines and the lines you drew out of it. While it has marks, it keeps its width.
+In the Mac app from our website you can now continue with Apple, also if you hide your email address.
+On a new device Margin says that it is loading your library, and how many of your spaces are here.
+Home shows just Continue and Starred; all your spaces have a page of their own behind “All spaces”.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-262/Margin-1.3.4-262.dmg" length="84864104" type="application/octet-stream" sparkle:edSignature="t8ScwYjYi/SAwhEtAf4zjbE+ST2r7JRSk0MWzoiJaQTY2V5/59xXFWNwsg4tjNvbFuSz4QoJQeFofjqXFYFgDA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-263/Margin-1.3.4-263.dmg" length="86035548" type="application/octet-stream" sparkle:edSignature="f9XTsn4f2J6tBBdvucvnK/y+8jKBd6oQcJVnpGpE66dHK+w5lKrlOp3OYo0cZJBNUqnjgQx9/zQrXXRD0DXOBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: k+rA02rW3wTzpjtSWdUcQp/jr7Qh+OAeOmGdceIJVvoEnn0yNqyJUhFVJmXCYMe9TbpQscqr1BoZ4YjHHDO1Dw==
-length: 1575
+edSignature: cSgLKRF7QI3CVTO+MyNOuX+26XND6imFENTbeI+jrkCxR6mbdBMwWnssU/PW1cLzG8XcMmFZRIASae6D9uvEAQ==
+length: 2005
 -->
