@@ -5,23 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.4</title>
-            <pubDate>Fri, 25 Dec 2026 18:47:51 -0500</pubDate>
+            <pubDate>Sat, 26 Dec 2026 12:42:35 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>263</sparkle:version>
+            <sparkle:version>264</sparkle:version>
             <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Reminders ring on your iPhone and iPad at their time even if you made them on the Mac and haven't opened Margin there since.
-A reminder written on the home screen shows in the chat right away; on the iPhone the chat could stay empty.
-What you mark on an answer on your iPad sits on the same words on your Mac, and small digits like Y₂ no longer leave gaps there.
-When you move an AI answer, your pen marks come along: circles, underlines and the lines you drew out of it. While it has marks, it keeps its width.
-In the Mac app from our website you can now continue with Apple, also if you hide your email address.
-On a new device Margin says that it is loading your library, and how many of your spaces are here.
-Home shows just Continue and Starred; all your spaces have a page of their own behind “All spaces”.
+            <description sparkle:format="plain-text"><![CDATA[Tell Margin or one of your agents to delete a space, and it goes to Recently deleted with everything in it; one tap on Undo brings it back. Tasks are being tried on one account first: a task can stand on a space as a card that shows how it goes and what an agent asks, and you can write on it by hand. Only its owner sees it; for everybody else there is just a blur.
+Typing in a space full of pictures no longer catches at the start of each word. A double-click makes a note you can type in at once, however far out you are. A right-click anywhere on a note offers Delete. No blue ring around the window after a click.
+When you set up Margin you can pick everything you study. The short tour says where your first note goes, what a subspace is, and what to do next.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-263/Margin-1.3.4-263.dmg" length="86035548" type="application/octet-stream" sparkle:edSignature="f9XTsn4f2J6tBBdvucvnK/y+8jKBd6oQcJVnpGpE66dHK+w5lKrlOp3OYo0cZJBNUqnjgQx9/zQrXXRD0DXOBA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-264/Margin-1.3.4-264.dmg" length="87564073" type="application/octet-stream" sparkle:edSignature="Hjw+JIACIvZeCvlWrYui4mddZ62XMgEK6W9IYk/HO8WqyhWsnfnu8Oak61BpwIUOboYhtZfapCqdfCWLlvTKBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: cSgLKRF7QI3CVTO+MyNOuX+26XND6imFENTbeI+jrkCxR6mbdBMwWnssU/PW1cLzG8XcMmFZRIASae6D9uvEAQ==
-length: 2005
+edSignature: wPLvTFeiTrtZ75nzQLMi5cG+ZgLYYiYacbT+A9wNP3HkoWEBQikQbAO+9qnY4CDt/C3L7ah9cVI7y3UmFxhfDQ==
+length: 1952
 -->
