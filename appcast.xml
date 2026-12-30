@@ -5,28 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.4</title>
-            <pubDate>Mon, 28 Dec 2026 17:49:29 -0500</pubDate>
+            <pubDate>Tue, 29 Dec 2026 13:41:55 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>266</sparkle:version>
+            <sparkle:version>267</sparkle:version>
             <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Talk with Margin: calls are back, on iPhone, iPad, Mac, Apple Watch and in the car, on every plan. Each question you ask out loud counts as one AI answer. On a Mac, click to interrupt. The Apple Watch app has a new look, keeps recording when the screen goes dark, and stops by itself after an hour.
-Pinch anywhere on a picture to keep zooming the canvas. View image is in its menu.
-A new device loads your spaces much faster.
-The page that asks for the AI is short now and shows what you get.
-Forget to name a space, and it names itself once you’ve left it alone for two minutes. On every plan.
-Opening a document or an answer no longer contacts other websites: an outside picture shows as a link until you tap it.
-Move an AI answer you wrote on to your inbox or another space, and Margin tells you that its pen marks stay behind.
-Save to Margin is black and white like the rest of Margin, and follows Dark Mode.
-Signing in with a two-step code asks for it once. An address that can’t be right is said before a code is sent.
-A new space reaches your other devices even when the older server refuses it.
-Agents are still being tried on one account: a task can be sent to one from its page, and connecting one takes a single tap.
-The new AI is still being tried on one account: its chat keeps the thread, also over many days.
+            <description sparkle:format="plain-text"><![CDATA[When an agent works in a space, you see its cursor bring, move and connect things, and what you set down stays yours.
+Calls on a Mac: choose which microphone Margin listens to. With headphones on you can talk over it. Muted is muted, on every device and in the car.
+Signing in is clearer: from the password to a code, a question when the address looks mistyped, and a page that says where to look for the code.
+On Max, Margin asks once whether web searches may also go to Parallel. A no changes nothing.
+On a Mac, Open chat stands right above the bar again.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-266/Margin-1.3.4-266.dmg" length="89688402" type="application/octet-stream" sparkle:edSignature="/B0ZTi/Fe9uFiQwHnozzdvHEjjeVYafFXWrpg6ssZbli5qptqnK0rZE7z6VaSaTRau/Tn5aOZS9I2UlluJdlCA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-267/Margin-1.3.4-267.dmg" length="90380424" type="application/octet-stream" sparkle:edSignature="nq5JzQLbfUx0xc4UofwMHm3XaLtr1FjARQjbepH5emkvP20hMHlom4D7etQ8i0ggsBz2Jiw1H5bEG23Tmxu2Dg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: q6BO83pac27TMH1SxJr+ct7mAarS7kOAx6RBsNUUbesbX4K+G9kIXj9cxSSb+520mt4CIK+e1UViI63HpdCCDQ==
-length: 2514
+edSignature: DAqiRnT0CXMO4kWjVPvYRSVLd2XP9lNfBrQDPdhTVp2OGqnv9pqwhR0HWBQ9ak2rRwl+c6WTH4cbnAAMgoTJBA==
+length: 1744
 -->
