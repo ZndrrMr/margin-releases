@@ -5,21 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.4</title>
-            <pubDate>Tue, 29 Dec 2026 13:41:55 -0500</pubDate>
+            <pubDate>Tue, 29 Dec 2026 22:11:38 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>267</sparkle:version>
+            <sparkle:version>268</sparkle:version>
             <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[When an agent works in a space, you see its cursor bring, move and connect things, and what you set down stays yours.
-Calls on a Mac: choose which microphone Margin listens to. With headphones on you can talk over it. Muted is muted, on every device and in the car.
-Signing in is clearer: from the password to a code, a question when the address looks mistyped, and a page that says where to look for the code.
-On Max, Margin asks once whether web searches may also go to Parallel. A no changes nothing.
-On a Mac, Open chat stands right above the bar again.
+            <description sparkle:format="plain-text"><![CDATA[New accounts get a new welcome: a short setup, then a guide who shows Margin on the canvas itself, step by step. Everybody else keeps what they know.
+A new page for the plans. Deleting your account now says plainly what is removed and when.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-267/Margin-1.3.4-267.dmg" length="90380424" type="application/octet-stream" sparkle:edSignature="nq5JzQLbfUx0xc4UofwMHm3XaLtr1FjARQjbepH5emkvP20hMHlom4D7etQ8i0ggsBz2Jiw1H5bEG23Tmxu2Dg=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.4-268/Margin-1.3.4-268.dmg" length="94713750" type="application/octet-stream" sparkle:edSignature="8I3VEdm+iLoo0SXnk8vj9NfBtWxuBxGwBBw0V8BNdoKLcHuZ3ra3DV5NhVr4HVJefL7zWlnSDp9WpqlS+LToAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: DAqiRnT0CXMO4kWjVPvYRSVLd2XP9lNfBrQDPdhTVp2OGqnv9pqwhR0HWBQ9ak2rRwl+c6WTH4cbnAAMgoTJBA==
-length: 1744
+edSignature: qrE2VaNLJkscYZACokVO3+XQ5DitSr4qzBx3GCszBRggdc0HkOHTtpRb3Tog+q9/lGAs4B2anGwJ4oYls3nhBA==
+length: 1427
 -->
