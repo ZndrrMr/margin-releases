@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.5</title>
-            <pubDate>Thu, 31 Dec 2026 16:00:06 -0500</pubDate>
+            <pubDate>Fri, 01 Jan 2027 16:15:57 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>270</sparkle:version>
+            <sparkle:version>271</sparkle:version>
             <sparkle:shortVersionString>1.3.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[A new way to read PDFs: all pages in one scroll, with margins on both sides to write in. It opens for PDFs you add from now on; the ones you have stay as they are.
-Margin can read a PDF aloud. Choose Listen in the toolbar and click a sentence, or press Space. Eight voices, up to 4.5 times as fast. How much you can listen each month depends on your plan.
+            <description sparkle:format="plain-text"><![CDATA[Speed Reader: read a PDF one word at a time. Open a PDF, choose Speed Reader in the menu with the three dots, and click where you want to start. The page goes along behind it. Space rests, the left and right arrows change the speed, up goes back a sentence, Escape is Done.
+The chat reads the PDF and the notes in front of you. A double-click in a PDF makes a note there.
+Large PDFs can be copied, duplicated and moved. Listen leaves out code and the words inside figures.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.5-270/Margin-1.3.5-270.dmg" length="95805217" type="application/octet-stream" sparkle:edSignature="gtygA29z4cH4W65hPYUnZm/ADvc/mRMR0lZhDZ7hqn+pJakX8vGQ95MOkWxlm5mie3IVBqE+4FWKs61D2wGkDA=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.5-271/Margin-1.3.5-271.dmg" length="96119497" type="application/octet-stream" sparkle:edSignature="AafkUtoBefAXA1BjIV1/BfbS3zo8rsupjJ/zrfqZpLxdCXIv3G9QrHsEzLkIB28XFvilhW3p4Tu7VkKRqQRpDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VI5jaIghRcnav/8N7sIPgf1aB33exxK53KqTcp2Wdc7ThPNK187/pargAyV5RyVNNKAakSAbGVmkR3RW+16cAA==
-length: 1542
+edSignature: W7Usyku7B7EVEvya5JlLtGUV+4Uk5kYD/+v2rHK8hBwkunE+Ld/wPAAkosr9hd8vjpyXcYRtQGC+fr0y+rxFAQ==
+length: 1659
 -->
