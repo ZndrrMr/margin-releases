@@ -5,18 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.5</title>
-            <pubDate>Fri, 01 Jan 2027 17:44:54 -0500</pubDate>
+            <pubDate>Fri, 01 Jan 2027 18:08:22 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>272</sparkle:version>
+            <sparkle:version>273</sparkle:version>
             <sparkle:shortVersionString>1.3.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Drag files into Margin: drop a PDF, a picture, a video or any other file from the Finder or your browser onto a space and it stays where you let go. Several at once work too, and so does a link to a web page or a PDF.
-Dropped on the home, Margin asks which space it goes in. If a file can't be added, Margin says why.
+            <description sparkle:format="plain-text"><![CDATA[The Speed Reader's words now stand in the middle of the window, and everything behind them is blurred. The page stays sharp while you click where to start. Click beside the words to go back to the page and pick another spot.
+Going from one sentence to the next, the highlight no longer flashes, in the Speed Reader and in Listen.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.5-272/Margin-1.3.5-272.dmg" length="96191347" type="application/octet-stream" sparkle:edSignature="73aFoI12hdEPJNZsGVzq4Kvgp9QunNtn907tmgw8GQCh9lnOE6BGV9fm2tybeIKIQd5k85597YeMAdYcxRNWDg=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.5-273/Margin-1.3.5-273.dmg" length="96185614" type="application/octet-stream" sparkle:edSignature="rqo27F1Lu1+OwYnVMY1JOE+IURJ28vc8ERK2+t1TeryDAIU545pR885DbYKctJlFkfQQnI6JaclcjAslRNXGAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: OPukAKY7Ib6HqiBOyN9ligf21B6tB2FeeOKik/JkalkmMKj/5yuGrAXQcnnlRBWE80AkBbrkbdOwDMGAsI5ODQ==
-length: 1504
+edSignature: O7ElrHtJgSdh2N0g+q5pszeZj4S9iRUqlyBdlYvVaO1pPYNCcYQPcI/cV95mdIO6YY5+dVHvefgbn2Cb/z8XCQ==
+length: 1516
 -->
