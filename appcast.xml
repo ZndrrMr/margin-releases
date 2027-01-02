@@ -5,18 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Margin</title>
         <item>
             <title>1.3.5</title>
-            <pubDate>Fri, 01 Jan 2027 18:08:22 -0500</pubDate>
+            <pubDate>Sat, 02 Jan 2027 01:20:33 -0500</pubDate>
             <link>https://www.use-margin.com</link>
-            <sparkle:version>273</sparkle:version>
+            <sparkle:version>274</sparkle:version>
             <sparkle:shortVersionString>1.3.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[The Speed Reader's words now stand in the middle of the window, and everything behind them is blurred. The page stays sharp while you click where to start. Click beside the words to go back to the page and pick another spot.
-Going from one sentence to the next, the highlight no longer flashes, in the Speed Reader and in Listen.
+            <description sparkle:format="plain-text"><![CDATA[Speed Reader shows a PDF one word at a time in the middle of the screen, with everything behind it blurred. Listening goes on by itself from one chapter to the next, and reads words in brackets too. The highlight no longer flashes between sentences. On iPhone the Continue card now lines up with Find or ask.
+Drag a PDF, a picture or any other file from Files or another app onto a space, and it stays where you let go.
+PDFs open where you left off, on whichever device you used last, and Continue on the home picks up what you listened to last on any of them.
+Margin takes less room: once it has checked that a newer backup is complete, it removes old-style backups and keeps fewer recent ones. Your library isn't touched.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.5-273/Margin-1.3.5-273.dmg" length="96185614" type="application/octet-stream" sparkle:edSignature="rqo27F1Lu1+OwYnVMY1JOE+IURJ28vc8ERK2+t1TeryDAIU545pR885DbYKctJlFkfQQnI6JaclcjAslRNXGAw=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/margin-releases/releases/download/v1.3.5-274/Margin-1.3.5-274.dmg" length="96568372" type="application/octet-stream" sparkle:edSignature="+Gh+uak99u6MDVaN+4JHmuUpa7FjHVPL1ojhktfOd85v6EnNOEeBs4GvxulzYA5NQB/oRoKYC8jfrrOZwH2MAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: O7ElrHtJgSdh2N0g+q5pszeZj4S9iRUqlyBdlYvVaO1pPYNCcYQPcI/cV95mdIO6YY5+dVHvefgbn2Cb/z8XCQ==
-length: 1516
+edSignature: NeejtosThDkMSFXIgeyMhzB6fg3t1Af/4HG91bbWFPjWqvd2CWhSQoSV59VayPj4IJf+zYQTtW0hPri8yUUzDg==
+length: 1910
 -->
